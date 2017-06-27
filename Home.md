@@ -20,3 +20,13 @@ Ele tem quatro componentes principais:
 Nesse artigo será mostrado como configurar a aplicação utilizando as configurações e as dependências automáticas do Spring Boot para criar uma aplicação web de maneira rápida e fácil e com praticamente nenhuma configuração necessária. Tecnicamente, vamos construir uma aplicação com o framework Spring MVC, o Spring Data JPA para fazer a persistência dos dados, o banco de dados H2 que já vem na instalação padrão do Spring Boot e o Thymeleaf para definir as visões. Este último é um template engine que substituiu o JSP.
 
 A documentação do Spring Boot se encontra em https://spring.io/docs/reference com outros projetos Spring.
+
+# Vantagens do FrameWork:
+- Fácil Instalação.
+- Configuração Mínima.
+- Toda a base do projeto já vem configurada.
+- Não é necessário a configuração do pom.xml
+
+# Desvantagens do FrameWork
+- Difícil entendimento devido ao vasto numero de funções que possui.
+- Não Possui uma Documentação em Português.
